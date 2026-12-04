@@ -54,5 +54,7 @@ My journey in computer science has led me to develop a passion for cybersecurity
 </div>
 
 ## Projects
-- Detection Lab
-- SOC Automation Project
+- ServiceDesk troubleshooting with powershell (ServiceDesk)
+- Incident handling and reporting (ServiceDesk)
+- Incident reports based on scenarios (SOC)
+- security alert analysis with HackTheBox labs (SOC)
