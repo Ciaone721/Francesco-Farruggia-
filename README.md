@@ -21,6 +21,7 @@ My journey in computer science has led me to develop a passion for cybersecurity
 | ServiceDesk troubleshooting          | <a href="https://google.com">Troubleshooting with Powershell</a>|
 | Incident handling (ServiceDesk) | <a>Hands-On Experience @ work</a>|
 | Incident reports (ServiceDesk)         | Hands-On Experience @ work|
+|SIEM like Experience with Dynamics365| Hands-On Experience @ work|
 | Incident Reports based on scenarios (SOC)     |<a href="">Incident reports</a>|
 | security alert analysis (SOC)                 |<a href="">HackTheBox analysis</a>|
 ## Tools
