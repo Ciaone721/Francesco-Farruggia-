@@ -1,4 +1,4 @@
-# Hello, I'm Francesco Farruggia
+# Hello, I'm Francesco Farruggia (THIS IS A WIP)
 <a href="https://www.linkedin.com/in/francesco-farruggia-a37b52372"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 I'm a Service Desk Modern Workplace Specialist @ WeAreProject with a strong passion for Cybersecurity.
@@ -18,13 +18,11 @@ My journey in computer science has led me to develop a passion for cybersecurity
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| ServiceDesk troubleshooting          | <a href="https://google.com">Detection Lab</a>|
-| Incident handling (ServiceDesk) | <a href="https://google.com">Detection Lab</a>|
-| Incident reports (ServiceDesk)         | SOC Automation Lab|
-| Incident Reports based on scenarios (SOC)     | SOC Automation Lab|
-| security alert analysis                  | SOC Automation Lab|
-| Scripting and Automation for Threat Mitigation | SOC Automation Lab|
-
+| ServiceDesk troubleshooting          | <a href="https://google.com">Troubleshooting with Powershell</a>|
+| Incident handling (ServiceDesk) | <a>Hands-On Experience @ work</a>|
+| Incident reports (ServiceDesk)         | Hands-On Experience @ work|
+| Incident Reports based on scenarios (SOC)     |<a href="">Incident reports</a>|
+| security alert analysis (SOC)                 |<a href="">HackTheBox analysis</a>|
 ## Tools
 
 ### Network
