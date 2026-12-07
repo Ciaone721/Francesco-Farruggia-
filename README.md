@@ -3,8 +3,11 @@
 
 I'm a Service Desk Modern Workplace Specialist @ WeAreProject with a strong passion for Cybersecurity.
  I'm constantly challenging myself by working on projects that help me grow both in my current role and toward my goal of building a career in Cybersecurity.
+
+ 
 I have extensive experience in customer support, with a strong ability to communicate technical concepts to both technical and non-technical audiences.
 My previous experience as a waiter helped me develop valuable soft skills, including adaptability, problem-solving, conflict de-escalation, and the ability to work effectively under pressure while interacting with different people every day.
+
 If you have any questions, suggestions, or simply want to connect, feel free to reach out via email at francescofarrugga017@gmail.com or send me a DM on LinkedIn.
 Thanks for stopping by, and I hope you enjoy exploring my projects!
 
