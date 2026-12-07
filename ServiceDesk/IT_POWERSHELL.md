@@ -127,7 +127,7 @@ Permettono di attivare o disattivare l'avvio dell'Hypervisor attraverso Windows 
 
 **Documentazione:**
 
-https://img.shields.io/badge/Visualizza_Documentazione-008C45?style=for-the-badge&logo=github&logoColor=white](../Scripts/IT_HYPERVISOR.md)
+[![Visualizza Documentazione](https://img.shields.io/badge/Visualizza_Documentazione-008C45?style=for-the-badge&logo=github&logoColor=white)](../Scripts/IT_HYPERVISOR.md)
 
 ---
 
@@ -135,11 +135,11 @@ https://img.shields.io/badge/Visualizza_Documentazione-008C45?style=for-the-badg
 
 ### Linguaggi di scripting e strumenti
 
-https://img.shields.io/badge/-PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white
+<img src="https://img.shields.io/badge/-PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
 
-https://img.shields.io/badge/-CMD-000000?style=for-the-badge&logo=windowsterminal&logoColor=white
+<img src="https://img.shields.io/badge/-CMD-000000?style=for-the-badge&logo=windowsterminal&logoColor=white" />
 
-https://img.shields.io/badge/-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white
+<img src="https://img.shields.io/badge/-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
 
 ### Strumenti Windows
 
