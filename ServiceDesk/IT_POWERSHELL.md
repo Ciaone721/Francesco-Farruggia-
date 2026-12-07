@@ -9,13 +9,13 @@ Benvenuto nel mio **PowerShell & CMD Troubleshooting Toolkit**!
 
 Questo progetto raccoglie una serie di script per il troubleshooting di Windows, sviluppati durante la mia esperienza come **Service Desk Modern Workplace Specialist @ WeAreProject**.
 
-L'obiettivo principale è semplificare le procedure di troubleshooting più comuni, automatizzare le attività diagnostiche ripetitive e migliorare l'efficienza durante l'analisi dei problemi relativi a Windows.
+L'obiettivo principale di questo progetto è semplificare le procedure di troubleshooting più comuni, automatizzare le attività diagnostiche ripetitive e migliorare l'efficienza durante l'analisi dei problemi relativi a Windows.
 
 Diversi script sono stati sviluppati a seguito di casi reali affrontati nel Service Desk, tra cui arresti anomali del sistema, schermate blu (BSOD), danneggiamento dei componenti Windows e problemi relativi ai software.
 
-Il progetto comprende sia **script PowerShell sia script Batch di Windows**, eseguibili attraverso il Prompt dei comandi (CMD).
+Il progetto comprende sia **script PowerShell sia script Batch di Windows**, progettati per essere eseguiti attraverso il Prompt dei comandi (CMD).
 
-Ogni strumento dispone di una documentazione tecnica che ne descrive il funzionamento, i comandi, i parametri e i possibili scenari di utilizzo.
+Ogni strumento include una documentazione tecnica che ne descrive il funzionamento, i comandi, i parametri e i possibili scenari di utilizzo.
 
 ## Obiettivi del progetto
 
@@ -24,7 +24,7 @@ Gli obiettivi principali di questo progetto sono:
 - Automatizzare le operazioni ripetitive di troubleshooting nel Service Desk.
 - Semplificare la diagnostica dei sistemi Windows.
 - Ridurre il tempo necessario per analizzare i problemi più comuni.
-- Fornire strumenti diagnostici accessibili tramite riga di comando.
+- Fornire strumenti di troubleshooting accessibili tramite riga di comando.
 - Documentare soluzioni pratiche sviluppate a partire da situazioni reali di assistenza tecnica.
 - Approfondire le conoscenze tecniche relative all'amministrazione Windows, PowerShell e CMD.
 
@@ -36,7 +36,7 @@ Gli obiettivi principali di questo progetto sono:
 
 Questo script automatizza l'esecuzione di due strumenti integrati in Windows: Deployment Image Servicing and Management (DISM) e System File Checker (SFC).
 
-Può essere utile per analizzare e riparare eventuali danneggiamenti dell'archivio dei componenti Windows e dei file di sistema protetti.
+Può essere utile per individuare eventuali danneggiamenti dell'archivio dei componenti Windows e dei file di sistema.
 
 **Funzionalità principali:**
 
@@ -47,7 +47,7 @@ Può essere utile per analizzare e riparare eventuali danneggiamenti dell'archiv
 
 **Documentazione:**
 
-https://img.shields.io/badge/Visualizza_Documentazione-008C45?style=for-the-badge&logo=github&logoColor=white](../Scripts/IT_DISM.md)
+[![Visualizza Documentazione](https://img.shields.io/badge/Visualizza_Documentazione-008C45?style=for-the-badge&logo=github&logoColor=white)](../Scripts/IT_DISM.md)
 
 ---
 
@@ -68,7 +68,7 @@ Utilizza PowerShell attraverso CMD per individuare gli eventi più rilevanti.
 
 **Documentazione:**
 
-https://img.shields.io/badge/Visualizza_Documentazione-008C45?style=for-the-badge&logo=github&logoColor=white](../Scripts/IT_BSOD.md)
+[![Visualizza Documentazione](https://img.shields.io/badge/Visualizza_Documentazione-008C45?style=for-the-badge&logo=github&logoColor=white)](../Scripts/IT_BSOD.md)
 
 ---
 
@@ -89,7 +89,7 @@ A differenza dello script dedicato ai BSOD, non applica filtri su specifici Even
 
 **Documentazione:**
 
-https://img.shields.io/badge/Visualizza_Documentazione-008C45?style=for-the-badge&logo=github&logoColor=white](../Scripts/IT_EVENTVIEWER.md)
+[![Visualizza Documentazione](https://img.shields.io/badge/Visualizza_Documentazione-008C45?style=for-the-badge&logo=github&logoColor=white)](../Scripts/IT_EVENTVIEWER.md)
 
 ---
 
@@ -111,7 +111,7 @@ Utilizza PowerShell attraverso CMD e permette al tecnico di specificare sia il d
 
 **Documentazione:**
 
-https://img.shields.io/badge/Visualizza_Documentazione-008C45?style=for-the-badge&logo=github&logoColor=white](../Scripts/IT_FILE.md)
+[![Visualizza Documentazione](https://img.shields.io/badge/Visualizza_Documentazione-008C45?style=for-the-badge&logo=github&logoColor=white)](../Scripts/IT_FILE.md)
 
 ---
 
@@ -121,13 +121,7 @@ https://img.shields.io/badge/Visualizza_Documentazione-008C45?style=for-the-badg
 
 Questi script sono stati sviluppati a seguito di casi reali di Service Desk relativi a schermate blu potenzialmente associate all'Hypervisor di Windows.
 
-Permettono di attivare o disattivare l'avvio dell'Hypervisor attraverso Windows Boot Configuration Data Editor (`bcdedit`).
-
-**Funzionalità principali:**
-
-- Attivazione dell'avvio dell'Hypervisor di Windows.
-- Disattivazione dell'avvio dell'Hypervisor.
-- Modifica della configurazione di avvio tramite BCDEdit.
+Permettono di attivare o disattivare l'avvio dell'Hypervisor attraverso Windows Boot Configuration Data Editor (`della configurazione di avvio tramite BCDEdit.
 - Supporto ai test diagnostici relativi a problemi di virtualizzazione.
 - Possibilità di ripristinare la configurazione originale dell'Hypervisor.
 
@@ -142,7 +136,9 @@ https://img.shields.io/badge/Visualizza_Documentazione-008C45?style=for-the-badg
 ### Linguaggi di scripting e strumenti
 
 https://img.shields.io/badge/-PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white
+
 https://img.shields.io/badge/-CMD-000000?style=for-the-badge&logo=windowsterminal&logoColor=white
+
 https://img.shields.io/badge/-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white
 
 ### Strumenti Windows
@@ -160,11 +156,6 @@ https://img.shields.io/badge/-Windows-0078D4?style=for-the-badge&logo=windows&lo
 1. Selezionare uno degli strumenti di troubleshooting disponibili.
 2. Aprire la relativa documentazione tecnica attraverso il pulsante **Visualizza Documentazione**.
 3. Leggere la descrizione dello script e la spiegazione dei comandi.
-4. Verificare i requisiti e le note importanti.
-5. Copiare lo script in un editor di testo.
-6. Salvare il file con estensione `.bat`.
-7. Eseguire lo script con i privilegi necessari.
-8. Analizzare i risultati ottenuti.
 
 ## Note importanti
 
