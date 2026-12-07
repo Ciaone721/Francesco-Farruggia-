@@ -29,7 +29,7 @@ Parallelamente, sto sviluppando le mie competenze nel campo della microsaldatura
 
 | Competenza | Progetto associato |
 |-----------------------------------------------|----------------------------|
-| Troubleshooting Service Desk | <a href="https://google.com">Troubleshooting con PowerShell</a> |
+| Troubleshooting Service Desk | <a href="ServiceDesk/IT_POWERSHELL.md">Troubleshooting con PowerShell</a> |
 | Gestione degli incidenti (Service Desk) | Esperienza pratica @ WeAreProject |
 | Reportistica degli incidenti (Service Desk) | Esperienza pratica @ WeAreProject |
 | Esperienza con Dynamics 365, simile alla gestione di un SIEM | Esperienza pratica @ WeAreProject |
