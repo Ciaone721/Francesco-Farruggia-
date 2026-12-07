@@ -1,4 +1,4 @@
-# Hello, I'm Francesco Farruggia <a href=""><img src="https://img.shields.io/badge/Italiano-008C45?style=for-the-badge&logoColor=white" alt="Italiano" align="right"/></a><a href=""><img src="https://img.shields.io/badge/English-0078D4?style=for-the-badge&logoColor=white" alt="English" align="right"/></a>
+# Hello, I'm Francesco Farruggia <a href="IT.md"><img src="https://img.shields.io/badge/Italiano-008C45?style=for-the-badge&logoColor=white" alt="Italiano" align="right"/></a><a href="EN.md"><img src="https://img.shields.io/badge/English-0078D4?style=for-the-badge&logoColor=white" alt="English" align="right"/></a>
 <a href="https://www.linkedin.com/in/francesco-farruggia-a37b52372"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 I'm a Service Desk Modern Workplace Specialist @ WeAreProject with a strong passion for Cybersecurity.
