@@ -21,7 +21,7 @@ My journey in computer science has led me to develop a passion for cybersecurity
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| ServiceDesk troubleshooting          | <a href="https://google.com">Troubleshooting with Powershell</a>|
+| ServiceDesk troubleshooting          | <a href="ServiceDesk/EN_POWERSHELL.md">Troubleshooting with Powershell</a>|
 | Incident handling (ServiceDesk) | <a>Hands-On Experience @ WeAreProject</a>|
 | Incident reports (ServiceDesk)         | Hands-On Experience @ WeAreProject|
 |SIEM like Experience with Dynamics365| Hands-On Experience @ WeAreProject|
