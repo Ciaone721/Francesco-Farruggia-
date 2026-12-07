@@ -1,11 +1,7 @@
 # PowerShell & CMD Troubleshooting Toolkit
 
-[![PowerShell](https://img.shields.io/badge/-PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
-![CMD](https://img.shields.io/badge/-CMD-000000?style=for-the-badge&logo=windowsterminal&logoColor=white)
-![Windows](https://img.shields.io/badge/-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-
 [![Italiano](https://img.shields.io/badge/Italiano-008C45?style=for-the-badge)](PowerShell-Troubleshooting_IT.md)
-[![English]tyle=for-the-badge](PowerShell-Troubleshooting_EN.md)
+[![English](https://img.shields.io/badge/English-0078D4?style=for-the-badge)](PowerShell-Troubleshooting_EN.md)
 
 ## Panoramica
 
@@ -188,8 +184,4 @@ Service Desk Modern Workplace Specialist @ WeAreProject
 
 Appassionato di Cybersecurity, troubleshooting Windows, amministrazione dei sistemi e infrastrutture IT.
 
-https://img.shields.io/badge/-LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white](https://www.linkedin.com/in/francesco-farruggia-a37b52372)
-
 ---
-
-https://img.shields.io/badge/Torna_al_Profilo-555555?style=for-the-badge&logo=github&logoColor=white](../IT.md)
