@@ -1,7 +1,7 @@
 # PowerShell & CMD Troubleshooting Toolkit
 
-[![Italiano](https://img.shields.io/badge/Italiano-008C45?style=for-the-badge)](PowerShell-Troubleshooting_IT.md)
-[![English](https://img.shields.io/badge/English-0078D4?style=for-the-badge)](PowerShell-Troubleshooting_EN.md)
+[![Italiano](https://img.shields.io/badge/Italiano-008C45?style=for-the-badge)](IT_POWERSHELL.md)
+[![English](https://img.shields.io/badge/English-0078D4?style=for-the-badge)](EN_POWERSHELL.md)
 
 ## Overview
 
