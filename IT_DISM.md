@@ -44,14 +44,14 @@ pause
 DISM /Online /Cleanup-Image /RestoreHealth
 ```
 
-DISM (Deployment Image Servicing and Management) è uno strumento integrato in Windows utilizzato per la manutenzione e la riparazione delle immagini del sistema operativo.
+DISM (Deployment Image Servicing and Management) è uno strumento di Windows utilizzato per la manutenzione e la riparazione delle immagini del sistema operativo.
 
 **Parametri:**
 
 - `DISM`: avvia lo strumento Deployment Image Servicing and Management.
 - `/Online`: indica di eseguire le operazioni sul sistema operativo attualmente in esecuzione.
 - `/Cleanup-Image`: consente di effettuare operazioni di manutenzione sull'immagine Windows.
-- `/RestoreHealth`: analizza l'archivio dei componenti Windows alla ricerca di eventuali danneggiamenti e tenta di ripararli.
+- `/RestoreHealth`: analizza l'archivio dei componenti Windows e tenta di riparare eventuali danneggiamenti.
 
 **Scopo:**
 
@@ -81,7 +81,7 @@ Garantire l'integrità dei file di sistema protetti di Windows, sostituendo quel
 | `@echo off` | Nasconde la visualizzazione dei comandi durante l'esecuzione dello script. |
 | `title` | Modifica il titolo della finestra del Prompt dei comandi. |
 | `echo` | Visualizza messaggi nella console. |
-| `echo.` | Inserisce una riga vuota per migliorare la leggibilità. |
+| `echo.` | Inserisce una riga vuota. |
 | `pause` | Mantiene aperta la finestra fino alla pressione di un tasto. |
 
 ## Perché eseguire DISM prima di SFC?
