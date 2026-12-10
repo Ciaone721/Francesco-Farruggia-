@@ -1,4 +1,4 @@
-# PowerShell & CMD Troubleshooting Toolkit
+# PowerShell & CMD Troubleshooting Toolkit  [![<- Indietro](https://img.shields.io/badge/Indietro-555555?style=forthebadge&logo=github&logoColor=white)](../IT.md)
 
 [![Italiano](https://img.shields.io/badge/Italiano-008C45?style=for-the-badge)](IT_POWERSHELL.md)
 [![English](https://img.shields.io/badge/English-0078D4?style=for-the-badge)](EN_POWERSHELL.md)
