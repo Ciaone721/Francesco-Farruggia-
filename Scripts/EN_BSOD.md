@@ -1,4 +1,4 @@
-# BSOD Log Analysis - Windows Event Viewer [![<- Back](https://img.shields.io/badge/Back-555555?style=forthebadge&logo=github&logoColor=white)]
+# BSOD Log Analysis - Windows Event Viewer   ![<- Back](https://img.shields.io/badge/Back-555555?style=forthebadge&logo=github&logoColor=white)
 
 ## Description
 
