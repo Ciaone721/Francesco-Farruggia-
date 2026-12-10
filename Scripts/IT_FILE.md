@@ -1,4 +1,4 @@
-# Ricerca programmi - Analisi del file system con PowerShell
+# Ricerca programmi - Analisi del file system con PowerShell [![<- Indietro](https://img.shields.io/badge/Indietro-555555?style=forthebadge&logo=github&logoColor=white)](../ServiceDesk/IT_POWERSHELL.md)
 
 ## Descrizione
 
