@@ -1,4 +1,4 @@
-# Analisi dei log di Windows - Ultimi 50 eventi di sistema
+# Analisi dei log di Windows - Ultimi 50 eventi di sistema [![<- Indietro](https://img.shields.io/badge/Indietro-555555?style=forthebadge&logo=github&logoColor=white)](../ServiceDesk/IT_POWERSHELL.md)
 
 ## Descrizione
 
