@@ -76,6 +76,9 @@ Parallelamente, sto sviluppando le mie competenze nel campo della microsaldatura
 <img src="https://img.shields.io/badge/-Trinity_College_London_B2-8B1E3F?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/-BTJA-0078D4?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/-Cisco_Modern_AI-049FD9?style=for-the-badge&logo=cisco&logoColor=white"/>
+<img src="https://img.shields.io/badge/-NSE%201-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" />
+<img src="https://img.shields.io/badge/-NSE%202-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" />
+<img src="https://img.shields.io/badge/-NSE%203-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" />
 <img src="https://img.shields.io/badge/-Microsoft%20SC--200-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/> (Attualmente in preparazione)
 </div>
 
